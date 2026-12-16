@@ -4,10 +4,13 @@
   <b>A chess engine built from scratch in Python. Play against it in your browser.</b>
 </p>
 
+<p align="center">
+  <img src="docs/chess-game.png" alt="AI Chess Engine — cover" width="100%">
+</p>
 
-<!-- Live demo: add your deployed URL here if you have one
-<p align="center"><a href="https://YOUR-DEMO-URL"><b>▶ Play the live demo</b></a></p>
--->
+<p align="center">
+  <a href="https://ai-chess-engine-nine.vercel.app/"><b>▶ Play online: ai-chess-engine-nine.vercel.app</b></a>
+</p>
 
 ---
 
